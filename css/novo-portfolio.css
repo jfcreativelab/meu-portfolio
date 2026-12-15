@@ -612,10 +612,3 @@ img { display: block; max-width: 100%; height: auto; }
     .logo-item { font-size: 1.1rem; padding: 0 1.8rem; }
     .footer { padding: 3rem 1rem 4rem; }
 }
-
-/* ---------- MOVIMENTO REDUZIDO ---------- */
-@media (prefers-reduced-motion: reduce) {
-    .noise-overlay { animation: none; }
-    *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
-    .skill-progress { transition: none; }
-}

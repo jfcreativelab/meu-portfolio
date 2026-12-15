@@ -45,8 +45,8 @@
     <link rel="stylesheet" href="css/novo-portfolio.css">
 
     <script>
-        document.documentElement.classList.add('js');
-        if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('motion');
+        // Efeitos sempre ativos, mesmo com as animações do Windows desligadas
+        document.documentElement.classList.add('js', 'motion');
     </script>
 
     <!-- Google Analytics 4 + Google Ads -->
